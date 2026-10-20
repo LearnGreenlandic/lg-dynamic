@@ -28,11 +28,11 @@ def q(sentence):
 		Q.append(w)
 		if w[0] == '-':
 			continue
-		w[0] = w[0].replace('+Abs', '+Ins')
-		w[0] = w[0].replace('+V+Ind+1Sg+3SgO', '+TAQ+QAR+V+Ind+1Sg')
-		if w[0] not in S.corpus_kv:
+		ans = w[0].replace('+Abs', '+Ins')
+		ans = ans.replace('+V+Ind+1Sg+3SgO', '+TAQ+QAR+V+Ind+1Sg')
+		if ans not in S.corpus_kv:
 			return
-		A.append([w[0], S.corpus_kv[w[0]]])
+		A.append([ans, S.corpus_kv[ans]])
 
 	QAs.append([Q, A])
 
