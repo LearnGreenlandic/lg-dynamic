@@ -17,7 +17,7 @@ S.patterns.append([
 	C() | Grep(r'^(akuere|asa|ator|eqqaama|eqqarsatigǝ|ilagǝ|ilassi|ilinniartip|isigǝ|nalu|nuannarǝ|paarǝ|paasi|taku|tusar).*(1Sg|4Sg|1Pl|4Pl)\+2SgO') | Inv(r'(VALLAAR|TURUJUSSUU|TAR|SSAQ|NNGUR|TIP|RIIR|TAQ|LIR|NIKUU|NIAR|LLUAR|LLUINNAR|GUNNAAR|GIARTUR|QQAAR|NIRU|QE)'),
 	])
 S.patterns.append([
-	C() | Grep(r'^(akuere|asa|ator|eqqaama|eqqarsatigǝ|ilagǝ|ilassi|ilinniartip|isigǝ|nalu|nuannarǝ|paarǝ|paasi|taku|tusar).*(1Sg|2Sg|4Sg|1Pl|2Pl|4Pl)\+3SgO') | Inv(r'(VALLAAR|TURUJUSSUU|TAR|SSAQ|NNGUR|TIP|RIIR|TAQ|LIR|NIKUU|NIAR|LLUAR|LLUINNAR|GUNNAAR|GIARTUR|QQAAR|NIRU|QE)'),
+	C() | Grep(r'^(akuere|asa|ator|eqqaama|eqqarsatigǝ|ilagǝ|ilassi|ilinniartip|isigǝ|nalu|nuannarǝ|paarǝ|paasi|taku|tusar).*(Con|Cau)\+(1Sg|2Sg|4Sg|1Pl|2Pl|4Pl)\+3SgO') | Inv(r'(VALLAAR|TURUJUSSUU|TAR|SSAQ|NNGUR|TIP|RIIR|TAQ|LIR|NIKUU|NIAR|LLUAR|LLUINNAR|GUNNAAR|GIARTUR|QQAAR|NIRU|QE)'),
 	])
 S.patterns.append([
 	C() | Grep(r'^(akuere|asa|ator|eqqaama|eqqarsatigǝ|ilagǝ|ilassi|ilinniartip|isigǝ|nalu|nuannarǝ|paarǝ|paasi|taku|tusar).*(2Sg|4Sg|2Pl|4Pl)\+1PlO') | Inv(r'(VALLAAR|TURUJUSSUU|TAR|SSAQ|NNGUR|TIP|RIIR|TAQ|LIR|NIKUU|NIAR|LLUAR|LLUINNAR|GUNNAAR|GIARTUR|QQAAR|NIRU|QE)'),
@@ -26,7 +26,7 @@ S.patterns.append([
 	C() | Grep(r'^(akuere|asa|ator|eqqaama|eqqarsatigǝ|ilagǝ|ilassi|ilinniartip|isigǝ|nalu|nuannarǝ|paarǝ|paasi|taku|tusar).*(1Sg|4Sg|1Pl|4Pl)\+2PlO') | Inv(r'(VALLAAR|TURUJUSSUU|TAR|SSAQ|NNGUR|TIP|RIIR|TAQ|LIR|NIKUU|NIAR|LLUAR|LLUINNAR|GUNNAAR|GIARTUR|QQAAR|NIRU|QE)'),
 	])
 S.patterns.append([
-	C() | Grep(r'^(akuere|asa|ator|eqqaama|eqqarsatigǝ|ilagǝ|ilassi|ilinniartip|isigǝ|nalu|nuannarǝ|paarǝ|paasi|taku|tusar).*(1Sg|2Sg|4Sg|1Pl|2Pl|4Pl)\+3PlO') | Inv(r'(VALLAAR|TURUJUSSUU|TAR|SSAQ|NNGUR|TIP|RIIR|TAQ|LIR|NIKUU|NIAR|LLUAR|LLUINNAR|GUNNAAR|GIARTUR|QQAAR|NIRU|QE)'),
+	C() | Grep(r'^(akuere|asa|ator|eqqaama|eqqarsatigǝ|ilagǝ|ilassi|ilinniartip|isigǝ|nalu|nuannarǝ|paarǝ|paasi|taku|tusar).*(Con|Cau)\+(1Sg|2Sg|4Sg|1Pl|2Pl|4Pl)\+3PlO') | Inv(r'(VALLAAR|TURUJUSSUU|TAR|SSAQ|NNGUR|TIP|RIIR|TAQ|LIR|NIKUU|NIAR|LLUAR|LLUINNAR|GUNNAAR|GIARTUR|QQAAR|NIRU|QE)'),
 	])
 S.patterns.append([
 	C() | Grep(r'^(akuere|asa|ator|eqqaama|eqqarsatigǝ|ilagǝ|ilassi|ilinniartip|isigǝ|nalu|nuannarǝ|paarǝ|paasi|taku|tusar).*Par\+(3Sg|3Pl)\+(1SgO|2SgO|1PlO|2PlO)') | Inv(r'(VALLAAR|TURUJUSSUU|TAR|SSAQ|NNGUR|TIP|RIIR|TAQ|LIR|NIKUU|NIAR|LLUAR|LLUINNAR|GUNNAAR|GIARTUR|QQAAR|NIRU|QE)'),
