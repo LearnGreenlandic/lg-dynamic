@@ -13,6 +13,21 @@ load_corpus('2xx-corpus.txt')
 S.patterns.append([
 	C() | Grep(r'(Cau|Con)\+(2Sg|4Sg|2Pl|4Pl)\+1SgO') | Inv(r'(\+TIP\+|QAR\+Sem/have\+QATE\+GE\+)') | Inv(r'^pi\+') | Inv(r'Sem/(A\+|ac\+|Lh\+|L\+|anmov|food|con|sem-c|dur|part-clo|sem-l|am|Lciv)'),
 	])
+S.patterns.append([
+	C() | Grep(r'(Cau|Con)\+(1Sg|4Sg|1Pl|4Pl)\+2SgO') | Inv(r'(\+TIP\+|QAR\+Sem/have\+QATE\+GE\+)') | Inv(r'^pi\+') | Inv(r'Sem/(A\+|ac\+|Lh\+|L\+|anmov|food|con|sem-c|dur|part-clo|sem-l|am|Lciv)'),
+	])
+S.patterns.append([
+	C() | Grep(r'(Cau|Con)\+(1Sg|2Sg|4Sg|1Pl|2Pl|4Pl)\+3SgO') | Inv(r'(\+TIP\+|QAR\+Sem/have\+QATE\+GE\+)') | Inv(r'^pi\+') | Inv(r'Sem/(A\+|ac\+|Lh\+|L\+|anmov|food|con|sem-c|dur|part-clo|sem-l|am|Lciv)'),
+	])
+S.patterns.append([
+	C() | Grep(r'(Cau|Con)\+(2Sg|4Sg|2Pl|4Pl)\+1PlO') | Inv(r'(\+TIP\+|QAR\+Sem/have\+QATE\+GE\+)') | Inv(r'^pi\+') | Inv(r'Sem/(A\+|ac\+|Lh\+|L\+|anmov|food|con|sem-c|dur|part-clo|sem-l|am|Lciv)'),
+	])
+S.patterns.append([
+	C() | Grep(r'(Cau|Con)\+(1Sg|4Sg|1Pl|4Pl)\+2PlO') | Inv(r'(\+TIP\+|QAR\+Sem/have\+QATE\+GE\+)') | Inv(r'^pi\+') | Inv(r'Sem/(A\+|ac\+|Lh\+|L\+|anmov|food|con|sem-c|dur|part-clo|sem-l|am|Lciv)'),
+	])
+S.patterns.append([
+	C() | Grep(r'(Cau|Con)\+(1Sg|2Sg|4Sg|1Pl|2Pl|4Pl)\+3PlO') | Inv(r'(\+TIP\+|QAR\+Sem/have\+QATE\+GE\+)') | Inv(r'^pi\+') | Inv(r'Sem/(A\+|ac\+|Lh\+|L\+|anmov|food|con|sem-c|dur|part-clo|sem-l|am|Lciv)'),
+	])
 
 cartesian()
 
