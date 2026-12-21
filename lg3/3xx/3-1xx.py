@@ -20,7 +20,7 @@ S.patterns.append([
 	])
 S.patterns.append([
 	sfx(C() | Grep(r'(Hprof|MIU|Mask|Fem|Hfam).*Rel\+Pl') | Inv(r'qatanngut.*QATE') | Inv(r'(anaana|ataata|ui|nuliaq|aappaq).*1SgPoss'), '\t@SUBJ>'),
-	sfx(C() | Grep(r'\+QATE\+GE\+Sem/have\+NNGIT.*\+Cau.*3Sg\+(1SgO|2SgO|1PlO|2PlO)') | Inv(r'(tunuliaqut|taaguut|qaammat|pissut|pilersaarut|piffissaq|paffequt|ajor|atassut|qatanngut\+Sem/Hfam\+QAR|TIP)'), '\t@CAU>'),
+	sfx(C() | Grep(r'\+QATE\+GE\+Sem/have\+NNGIT.*\+Cau.*3Pl\+(1SgO|2SgO|1PlO|2PlO)') | Inv(r'(tunuliaqut|taaguut|qaammat|pissut|pilersaarut|piffissaq|paffequt|ajor|atassut|qatanngut\+Sem/Hfam\+QAR|TIP)'), '\t@CAU>'),
 	sfx(C() | Grep(r'uanga\+Pron\+Abs\+1Pl'), '\t@SUBJ>'),
 	['P2\tP2\t@PRED'],
 	['.\t.\t@CLB'],
